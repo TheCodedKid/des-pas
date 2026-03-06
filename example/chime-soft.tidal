@@ -1,0 +1,7 @@
+-- "Soft Wake" — ambient layered pad, gentle and atmospheric
+-- Recommended duration: 8
+-- Slow saw pads fade in panned across the stereo field,
+-- while a piano arpeggio rises over the top.
+setcps (1/6)
+d1 $ n "0 7 12" # sound "supersaw" # gain 0.32 # release 6.0 # attack 1.8 # pan (slow 4 sine)
+d2 $ n "4 7 12 16" # sound "superpiano" # gain 0.58 # release 3.5 # velocity 0.65

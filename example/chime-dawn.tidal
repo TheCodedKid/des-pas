@@ -1,0 +1,7 @@
+-- "Dawn" — warm ascending major arpeggio, Mac-inspired
+-- Recommended duration: 6
+-- A major 9th chord (C-E-G-C-E) unfolds over 6 seconds,
+-- with a soft saw pad blooming underneath.
+setcps (1/6)
+d1 $ n "0 4 7 12 16" # sound "superpiano" # gain 0.78 # release 2.8 # velocity 0.72
+d2 $ n "0" # sound "supersaw" # gain 0.2 # release 6.0 # attack 0.5

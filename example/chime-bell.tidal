@@ -1,0 +1,7 @@
+-- "Bell Tower" — pure tuning-fork bells ascending in fifths
+-- Recommended duration: 7
+-- superfork gives a clean, resonant bell tone.
+-- d1: C-G-C-G ascending two octaves; d2: low C piano sustains beneath.
+setcps (1/6)
+d1 $ n "0 7 12 19" # sound "superfork" # gain 0.85 # release 5.0
+d2 $ n "0" # sound "superpiano" # gain 0.38 # release 7.0 # velocity 0.5

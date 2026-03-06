@@ -1,0 +1,3 @@
+setcps (1/2)
+d1 $ n "0 4 7 11 12" # sound "supersaw" # gain 0.7 # release 0.5 # pan (slow 4 sine)
+d2 $ n "0" # sound "superpiano" # gain 0.35 # release 3.0 # velocity 0.6

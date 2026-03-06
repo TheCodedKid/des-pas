@@ -1,0 +1,78 @@
+{
+  "nodes": {
+    "dirt-samples": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1742324136,
+        "narHash": "sha256-OzVvy/L6jfEgGx3dMdhe/PkfMAWVV0HQ9wGy500++fw=",
+        "owner": "tidalcycles",
+        "repo": "Dirt-Samples",
+        "rev": "c74fc80f8db8038f6a33648ffef5ac00a07ad402",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tidalcycles",
+        "repo": "Dirt-Samples",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1772624091,
+        "narHash": "sha256-QKyJ0QGWBn6r0invrMAK8dmJoBYWoOWy7lN+UHzW1jc=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "80bdc1e5ce51f56b19791b52b2901187931f5353",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "dirt-samples": "dirt-samples",
+        "nixpkgs": "nixpkgs",
+        "superdirt": "superdirt",
+        "vowel": "vowel"
+      }
+    },
+    "superdirt": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1765057196,
+        "narHash": "sha256-5uiFE3unwqAIwYTLImFGym/7kzWfC6JTmfejaCb10E0=",
+        "owner": "musikinformatik",
+        "repo": "SuperDirt",
+        "rev": "650a1d6429245e0d1b4afa3312863394c1520004",
+        "type": "github"
+      },
+      "original": {
+        "owner": "musikinformatik",
+        "repo": "SuperDirt",
+        "type": "github"
+      }
+    },
+    "vowel": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1641306144,
+        "narHash": "sha256-zfF6cvAGDNYWYsE8dOIo38b+dIymd17Pexg0HiPFbxM=",
+        "owner": "supercollider-quarks",
+        "repo": "Vowel",
+        "rev": "ab59caa870201ecf2604b3efdd2196e21a8b5446",
+        "type": "github"
+      },
+      "original": {
+        "owner": "supercollider-quarks",
+        "repo": "Vowel",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
